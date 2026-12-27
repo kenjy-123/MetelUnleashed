@@ -2,7 +2,7 @@
   <img src="https://i.imgur.com/fIAjvWR.jpeg" alt="METEL UNLEASHED " width="100%">
 </p>
 
-# METEL UNLEASHED — v1.4.0 *(By Kenjy)*
+# METEL UNLEASHED — v1.5.0 *(By Kenjy)*
 
 ---
 
@@ -25,18 +25,20 @@
 > - Most of the cheats in the `F1` menu are disabled when you activate an anomaly.
 
 ---
+- 
+## 🆕 WHAT'S NEW IN v1.5.0?
 
-## 🆕 WHAT'S NEW IN v1.4.0?
-
-- **The Seed System** — Share and replay exact item locations and safe codes! Includes Random Mode and 5 save seed slots.
-- **Christmas Mode** — A visual overhaul with custom snow/blood textures, falling snow, and hidden vanilla decorations.
-- **Major Anomaly Fixes & many mod bugs fixed**
-- **"Perfectionist"** achievement now track your progress correctly.
-- **Keyboard Overlay Redesign** — A beautiful new AZERTY layout that hides intelligently in the main menu.
+- **Introduction of Discord Rich Presence into the mod (can be disabled in UserData/MelonPreferences.cfg)**
+- **Improvement of the anomalies menu**
+- **Progress bar and check marks for completed anomalies in anomaly menu**
+- **Menu animations (Smooth fade in / fade out on the F1, Anomaly and Legit menus)**
+- **Short cooldown to prevent menu spam**
+- **Reworked "Legendary" graphics quality**
+- **Christmas preset: the grass and dirt are now covered in snow**
 
 ---
 
-## HOW TO USE THE SEED SYSTEM
+## HOW TO USE THE SEED SYSTEM?
 
 1. Open the Mod Menu (`F1`) and go to **"SEED SYSTEM"**.
 2. Type a number in the box and click **"Apply Seed"**.
@@ -50,6 +52,12 @@
 
 - **To Enable it:** Go to `F1`, **ATMOSPHERE**, Activate **"Video game presets"**, then select **"Christmas"** theme.
 - **To disable it:** Go to `F1`, **"ATMOSPHERE"**, then Click **"Restore original"** or select another preset *(like Granny)*.
+
+## 📱 WILL THERE BE A MOBILE PORT OF THE MOD?
+ 
+I started the project, and I thought it was entirely possible, but as it turns out I don't think I’ll be able to release it.
+
+To put it shortly: For implement the mod on mobile, I need LemonLoader (the mobile equivalent of MelonLoader for PC). However, my phone fails to launch the game once it’s been patched with LemonLoader, which makes it impossible for me to implement the mod on mobile at least for now.
 
 ---
 
@@ -83,6 +91,18 @@
 ---
 
 ## 📜 CHANGELOG
+
+### v1.5.0   The Winter Polish Update
+- Introduction of Discord Rich Presence into the mod (can be disabled by the player in UserData/MelonPreferences.cfg)
+- Improvement of the anomalies menu
+- Progress bar and check marks for completed anomalies in anomaly menu
+- F1, Anomaly and Legit menus animations
+- Short cooldown to prevent menu spam
+- Reworked "Legendary" graphics quality
+- Christmas preset: the grass and dirt are now covered in snow
+- Fixed the Anomaly Menu shrinking and breaking its layout
+- Fixed Graphics effects no longer stack when switching quality levels
+
 
 ### v1.4.0 — The Winter & Seed Update
 - Added **Seed System** *(Custom seeds, Random mode, 5 save slots, HUD display)*.
@@ -149,63 +169,39 @@ Discord: `kenjy123_`
 # METEL UNLEASHED — CHANGELOG
 
 ---
+ 
+## v1.5.0 — Winter Polish Update (Made by Kenjy)
 
-## v1.4.0 — Seed of Winter Update *(Made by Kenjy)*
+# 🎉 NEW FEATURES
 
-### 🎉 NEW FEATURES!
+**1) Discord Rich Presence into the mod:**
 
-#### 1) SEED SYSTEM
-- **Custom Seeds:** Input any number to generate the exact same item placements and safe/terminals codes.
-- **Random Mode:** A button for generates a random seed *(P-S Playing with an anomaly forces Random Mode, you can't play with your own seeds)*.
-- **Saved Seeds:** Save up to 5 of your favorite seeds in the `F1` menu.
-- Your active seed is shown in the top-left corner in-game.
+- Your Discord profile now shows that you're playing Metel: Unleashed
+- Displays your current chapter, active anomaly and seed
+- Can be disabled by the player in UserData/MelonPreferences.cfg
 
-#### 2) CHRISTMAS ATMOSPHERE PRESET *(Exclusive v1.4 Update)*
-- New **"Christmas"** Atmosphere Preset.
-- **Custom Textures:** Snowy, bloody, and icy versions of walls floors and bricks.
-- Activates hidden vanilla Christmas assets *(trees, plants and lights)*.
-- **Snow Particles:** Beautiful, dense snow that stays active even on Low/Very Low graphics settings.
+**2) Redesigned Anomaly Menu**
+- Improvement of the anomalies menu
+- Progress bar and check marks for completed anomalies
+- Anomaly preview images (coming in v1.6)
 
-#### 3) UI
-- Redesigned **Keyboard Overlay**.
-- The keyboard hides in the Main Menu, but keeps `F1-F4` visible.
-- **Anomaly Menu Redesign**.
+**3) Menu Animations**
+- Smooth fade in / fade out on the F1, Anomaly and Legit menus
+- Short cooldown to prevent menu spam
 
----
+# ✨ IMPROVEMENTS
 
-### 🛠️ ANOMALY FIXES:
+- Reworked "Legendary" graphics quality
+- Lighter shadows on Ultra and Legendary for better performance
+- Ctrl + Mouse Wheel now resizes the Legit Menu too
+- Christmas preset: the grass and dirt are now covered in snow
 
-- **Don't Stand Up:**
-  - Fixed a massive freeze caused by the audio loading of the maniac's responses *(they are now preloaded)*.
-  - Fixed the **"Double Maniac"** bug.
-  - Now if you have walked more than 3 meters while upright, the maniac will indeed enter pursuit mode in Chapter 1 : If you are outside the cage or if you close the cage door at the very last moment.
+# 🛠️ BUG FIXES
 
-- **Teleport & Fog:**
-  - Fixed the critical UI bug where you couldn't click on Terminals or Safes after teleporting.
-  - Added a restriction to prevent teleporting outside the house in Chapter 1.
+- Menus no longer shrink by accident
+- Fixed the Anomaly Menu shrinking and breaking its layout
+- Graphics effects no longer stack when switching quality levels
 
-- **Inventory Flood:**
-  - Spawning now adapts to the number of free slots in your inventory in first 3 chapters *(Alan, Emily and Eugene)*.
-
-- **Shrinking:**
-  - You can now jump to reach otherwise inaccessible areas when you are small.
-  - Fixed collision bugs with the chair in Chapter 3.
-
-- **Speedrun:**
-  - `[Speedrun]` **"Show Timer"** and **FOV** sliders are now locked in the Legit Menu (`K`).
-
-- **Silent Hunt:**
-  - Fixed the maniac's logic in Chapter 1 *(like Don't Stand up final fixe)*.
-
----
-
-### 🐛 OTHERS BUG FIXES:
-
-- **God Mode (`F2`):** Fixed a softlock where `F2` remained permanently blocked after a catch or scene change.
-- The game's pause mode now functions correctly.
-- **Achievements:**
-  - Fixed a crash on startup on MelonLoader logs.
-  - The **"Perfectionist"** achievement can now be unlocked correctly.
 
 ---
 
@@ -245,6 +241,70 @@ Thanks to everyone who supports the mod! 🫶 ❤️
 Discord: `kenjy123_`
 
 ---
+
+## v1.4.0 — Seed of Winter Update (Made by Kenjy)
+ 
+# FEATURES!
+
+**1) SEED SYSTEM**
+
+- Custom Seeds: Input any number to generate the exact same item placements and safe/terminals codes.
+- Random Mode: A button for generates a random seed (P-S Playing with an anomaly forces Random Mode, you can't play with your own seeds)
+- Saved Seeds: Save up to 5 of your favorite seeds in the F1 menu
+- Your active seed is shown in the top-left corner in-game
+
+**2) CHRISTMAS ATMOSPHERE PRESET (Exclusive v1.4 Update)**
+
+- New "Christmas" Atmosphere Preset
+- Custom Textures: Snowy, bloody, and icy versions of walls floors and bricks
+- Activates hidden vanilla Christmas assets (trees, plants and lights)
+- Snow Particles: Beautiful, dense snow that stays active even on Low/Very Low graphics settings
+
+**3) UI**
+
+- Redesigned Keyboard Overlay
+- The keyboard hides in the Main Menu, but keeps F1-F4 visible.
+- Anomaly Menu Redesign
+
+---
+
+**ANOMALY FIXES:**
+
+- Don't Stand Up:*
+  - Fixed a massive freeze caused by the audio loading of the maniac's responses (they are now preloaded)
+  - Fixed the "Double Maniac" bug
+  - Now if you have walked more than 3 meters while upright, the maniac will indeed enter pursuit mode in Chapter 1 : If you are outside the cage or if you close the cage door at the very last moment
+
+- Teleport & Fog:
+  - Fixed the critical UI bug where you couldn't click on Terminals or Safes after teleporting
+  - Added a restriction to prevent teleporting outside the house in Chapter 1
+
+- Inventory Flood:
+  - Spawning now adapts to the number of free slots in your inventory in first 3 chapters (Alan, Emily and Eugene)
+
+- Shrinking:
+  - You can now jump to reach otherwise inaccessible areas when you are small
+  - Fixed collision bugs with the chair in Chapter 3
+
+- Speedrun
+- "Show Timer" and FOV sliders are now locked in the Legit Menu (K)
+
+ Silent Hunt:
+
+  - Fixed the maniac's logic in Chapter 1 (like Don't Stand up final fixe)
+
+---
+
+### OTHERS BUG FIXES:
+
+- God Mode (F2): Fixed a softlock where F2 remained permanently blocked after a catch or scene change
+
+- The game's pause mode now functions correctly
+- Achievements:
+  - Fixed a crash on startup on MelonLoader logs.
+  - The "Perfectionist" achievement can now be unlocked correctly.
+
+-------
 
 ## v1.3.0 — The Best Unleashed update
 
